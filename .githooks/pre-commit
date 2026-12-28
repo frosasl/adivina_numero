@@ -1,0 +1,4 @@
+#!/bin/sh
+# Verificación completa antes de cada commit (ver AGENTS.md).
+# Si falla, corrige lo que indica el resumen; no uses --no-verify.
+exec uv run python scripts/check.py

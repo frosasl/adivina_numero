@@ -1,0 +1,48 @@
+[project]
+name = "adivina-numero"
+version = "0.1.0"
+description = "Juego de consola: adivina el número secreto entre 1 y 100."
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = []
+
+[project.scripts]
+adivina = "adivina_numero.consola:main"
+
+[build-system]
+requires = ["uv_build>=0.13,<0.14"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "mypy",
+    "pytest",
+    "pytest-bdd>=8",
+    "pytest-timeout",
+    "ruff",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py314"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+
+[tool.mypy]
+strict = true
+files = ["src", "tests", "scripts"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = ["--strict-markers"]
+bdd_features_base_dir = "tests/features"
+timeout = 10
+markers = [
+    "hu01: HU-01 Generar el número secreto",
+    "hu02: HU-02 Interpretar lo que escribe el jugador",
+    "hu03: HU-03 Comparar y dar una pista",
+    "hu04: HU-04 Jugar una partida completa",
+    "hu05: HU-05 Ejecutar el juego",
+    "pendiente: historia sin construir; conftest.py la convierte en xfail estricto",
+]
