@@ -34,7 +34,7 @@ def generar_secreto(rng: random.Random) -> int:
 
     Usa solo el generador `rng` recibido, nunca el módulo `random` global.
     """
-    raise NotImplementedError("HU-01 pendiente")
+    return rng.randint(MINIMO, MAXIMO)
 
 
 def interpretar_intento(texto: str) -> int:

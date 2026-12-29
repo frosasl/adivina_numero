@@ -1,5 +1,5 @@
 # language: es
-@hu01 @pendiente
+@hu01
 Característica: Generar el número secreto
   Como jugador
   Quiero que el juego elija un número secreto al azar entre 1 y 100
