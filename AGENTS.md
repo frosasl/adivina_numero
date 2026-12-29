@@ -71,3 +71,7 @@ Un test que ya pasa con la marca puesta también sale en rojo, como XPASS estric
 
 ## Aprendizajes
 <!-- Fase 4: cada corrección importante se vuelve una regla aquí (fecha · regla · porqué). -->
+- 2026-12-29 · Mensajes de commit con tipo según el cambio: `feat(hu0X): …` para una historia,
+  `fix: …` para errores, `docs: …`, `test: …` y `chore: …` (solo tareas sin cambio de
+  comportamiento). Por qué: el commit de HU-01 usó `chore:` y el historial debe mostrar qué
+  commits agregan funcionalidad.
