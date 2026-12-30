@@ -1,5 +1,5 @@
 # language: es
-@hu04 @pendiente
+@hu04
 Característica: Jugar una partida completa
   Como jugador
   Quiero seguir intentando con pistas hasta acertar y ver cuántos intentos necesité
