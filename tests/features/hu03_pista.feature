@@ -1,5 +1,5 @@
 # language: es
-@hu03 @pendiente
+@hu03
 Característica: Comparar el intento y dar una pista
   Como jugador
   Quiero saber si el número secreto es mayor o menor que mi intento

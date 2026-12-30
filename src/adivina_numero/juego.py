@@ -71,4 +71,10 @@ def interpretar_intento(texto: str) -> int:
 
 def comparar(intento: int, secreto: int) -> Pista:
     """HU-03: indica si el secreto es mayor, menor o igual al intento."""
-    raise NotImplementedError("HU-03 pendiente")
+
+    if intento == secreto:
+        return Pista.CORRECTO
+    elif intento > secreto:
+        return Pista.MENOR
+    else:
+        return Pista.MAYOR
