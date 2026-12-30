@@ -4,14 +4,24 @@ Ver docs/03-historias.md (HU-01, HU-02, HU-03) y docs/01-problema.md (reglas D1-
 """
 
 import random
+import re
 from enum import Enum
 from typing import Final
 
+"""
+Rango de valores permitidos para el número secreto.
+"""
 MINIMO: Final = 1
 MAXIMO: Final = 100
 
 MENSAJE_INVALIDA: Final = "Entrada inválida: escribe un número entero."
 MENSAJE_FUERA_DE_RANGO: Final = f"Fuera de rango: el número debe estar entre {MINIMO} y {MAXIMO}."
+
+"""
+Validar la entrada del jugador.
+"""
+ENTRADA_VALIDA: Final = r"\s*\-?[0-9]{1,}\s*"
+REGEX: Final = re.compile(ENTRADA_VALIDA)
 
 
 class EntradaInvalida(ValueError):
@@ -45,7 +55,18 @@ def interpretar_intento(texto: str) -> int:
     EntradaInvalida(MENSAJE_FUERA_DE_RANGO) si queda fuera de MINIMO..MAXIMO.
     No debe lanzar ninguna otra excepción.
     """
-    raise NotImplementedError("HU-02 pendiente")
+
+    if not REGEX.fullmatch(texto):
+        raise EntradaInvalida(MENSAJE_INVALIDA)
+
+    try:
+        intento = int(texto)
+    except ValueError as error:
+        raise EntradaInvalida(MENSAJE_FUERA_DE_RANGO) from error
+    else:
+        if intento < MINIMO or intento > MAXIMO:
+            raise EntradaInvalida(MENSAJE_FUERA_DE_RANGO)
+    return intento
 
 
 def comparar(intento: int, secreto: int) -> Pista:

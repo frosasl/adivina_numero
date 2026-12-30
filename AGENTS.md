@@ -7,6 +7,7 @@ explicar, revisar y proponer, pero no implementa historias completas si no se le
 ## Mapa
 | Ruta | Qué hay |
 |------|---------|
+| `MEMORY.md` | **Leer al empezar.** Estado actual, decisiones y aprendizajes entre sesiones (≤50 líneas; actualizarlo al cerrar cada historia) |
 | `docs/00-plan.md` | Plan de Definición y Preparación, y su estado |
 | `docs/01-problema.md` | Reglas D1–D12, **mensajes exactos**, decisiones de entorno P1–P5 |
 | `docs/02-algoritmo.md` | Pasos, pseudocódigo, diagrama y qué función hace cada paso |

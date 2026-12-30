@@ -7,7 +7,7 @@ import pytest
 
 from adivina_numero.juego import EntradaInvalida, interpretar_intento
 
-pytestmark = [pytest.mark.hu02, pytest.mark.pendiente]
+pytestmark = [pytest.mark.hu02]
 
 INVALIDA = "Entrada inválida: escribe un número entero."
 FUERA_DE_RANGO = "Fuera de rango: el número debe estar entre 1 y 100."

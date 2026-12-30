@@ -1,5 +1,5 @@
 # language: es
-@hu02 @pendiente
+@hu02
 Característica: Interpretar lo que escribe el jugador
   Como jugador
   Quiero que el juego entienda el número que escribo y me avise si escribí algo incorrecto
