@@ -1,5 +1,5 @@
 # language: es
-@hu05 @pendiente
+@hu05
 Característica: Ejecutar el juego
   Como jugador
   Quiero arrancar el juego con un solo comando

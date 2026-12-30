@@ -3,6 +3,7 @@
 Ver docs/03-historias.md (HU-04, HU-05) y los mensajes exactos en docs/01-problema.md.
 """
 
+import random
 from collections.abc import Callable
 from typing import Final
 
@@ -54,4 +55,5 @@ def main() -> None:
     Debe hacer jugar(generar_secreto(random.Random())) y no devolver nada
     (si devolviera los intentos, `adivina` saldría con ese número como código de error).
     """
-    raise NotImplementedError("HU-05 pendiente")
+
+    jugar(juego.generar_secreto(random.Random()))
